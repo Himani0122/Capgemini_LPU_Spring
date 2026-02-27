@@ -1,0 +1,23 @@
+package classlevelconfig;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+
+@Component
+public class Person {
+	
+	@Autowired
+	private Mobile mo;
+	
+	public Mobile getMo() {
+		return mo;
+	}
+
+	public void setMo(Mobile mo) {
+		this.mo = mo;
+	}
+
+	public void message() {
+		System.out.println("Hi");
+	}
+}

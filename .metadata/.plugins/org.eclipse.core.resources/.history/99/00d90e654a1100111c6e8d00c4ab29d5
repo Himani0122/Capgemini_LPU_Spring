@@ -1,0 +1,5 @@
+package com.SpringHibernate.config;
+
+public class Employeedao {
+
+}

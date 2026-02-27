@@ -1,0 +1,26 @@
+package com.SpringHibernate.dao;
+
+import javax.persistence.EntityManager;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import com.SpringHibernate.dto.Employee;
+
+public class Employeedao {
+	@Autowired
+	EntityManager enity;
+	
+	public void insert(Employee e) {
+		enity.getTransaction().begin();
+		Employee em = findById(e.getId());
+		if(em==null) {
+			enity.persist(e);
+		}else {
+			System.out.println("Data Exist");
+		}
+		enity.getTransaction().commit();
+	}
+	public Employee findById(int id) {
+		return enity.find(Employee.class, id);
+	}
+}

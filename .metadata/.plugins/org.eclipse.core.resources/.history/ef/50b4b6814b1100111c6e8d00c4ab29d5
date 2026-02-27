@@ -1,0 +1,11 @@
+package com.SpringHibernate.main;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+import com.SpringHibernate.DemoConfiguration;
+
+public class Main {
+	public static void main(String[] args) {
+		AnnotationConfigApplicationContext ioc = new AnnotationConfigApplicationContext(DemoConfiguration.class);
+	}
+}

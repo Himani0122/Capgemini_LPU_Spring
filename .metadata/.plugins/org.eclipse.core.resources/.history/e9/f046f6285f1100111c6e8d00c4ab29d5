@@ -1,0 +1,15 @@
+package com.SpringHibernate.main;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+import com.SpringHibernate.config.DemoConfiguration;
+import com.SpringHibernate.dto.Employee;
+
+public class Main {
+	public static void main(String[] args) {
+		AnnotationConfigApplicationContext ioc = new AnnotationConfigApplicationContext(DemoConfiguration.class);
+//		Employee e1 = ioc.getBean(Employee.class);
+//		Employee e2 = ioc.getBean(Employee.class);
+//		System.out.println(e1==e2);
+	}
+}

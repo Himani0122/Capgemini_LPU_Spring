@@ -1,0 +1,40 @@
+package com.SpringHibernate.main;
+
+import javax.annotation.PostConstruct;
+import javax.annotation.PreDestroy;
+import javax.persistence.EntityManager;
+import javax.persistence.EntityManagerFactory;
+import javax.persistence.Persistence;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class JPAUtil {
+	
+	EntityManagerFactory emf;
+	EntityManager em;
+	
+	@PostConstruct
+	public void createConnection() {
+		System.out.println("Connection");
+		emf=Persistence.createEntityManagerFactory("postgres");
+		em=emf.createEntityManager();
+	}
+	
+	@PreDestroy
+	public void destroyConnection() {
+		System.out.println("closed");
+		em.close();
+		emf.close();
+	}
+	
+//	@PostConstruct
+//	public void display() {
+//		System.out.println("Display");
+//	}
+//	
+//	@PreDestroy
+//	public void print() {
+//		System.out.println("Print");
+//	}
+}

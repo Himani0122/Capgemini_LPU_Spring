@@ -1,0 +1,28 @@
+package classlevelconfig;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Scanner;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.ComponentScan;
+import org.springframework.context.annotation.Configuration;
+
+@Configuration
+@ComponentScan(basePackages = "classlevelconfig")
+public class DemoConfiguration {
+	@Bean
+	public Scanner getScanner() {
+		return new Scanner(System.in);
+	}
+	
+	@Bean
+	public ArrayList<String> getArrayList(){
+		return new ArrayList<String>();
+	}
+	
+	@Bean
+	public HashMap<String,Integer> getHashMap(){
+		return new HashMap<String,Integer>();
+	}
+}

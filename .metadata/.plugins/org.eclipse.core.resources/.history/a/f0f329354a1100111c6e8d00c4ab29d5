@@ -1,0 +1,25 @@
+package com.SpringHibernate.dao;
+
+import javax.persistence.EntityManager;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Repository;
+
+import com.SpringHibernate.dto.Employee;
+
+@Repository
+public class Employeedao {
+	
+	@Autowired
+	EntityManager entity;
+	
+	public void insert(Employee e) {
+		entity.getTransaction().begin();
+		findById(e.getId());
+		entity.getTransaction().commit();
+	}
+	
+	public Employee findById(int id) {
+		return entity.find(Employee.class, id);
+	}
+}

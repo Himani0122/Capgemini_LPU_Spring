@@ -1,0 +1,5 @@
+package com.SpringHibernate;
+
+public class DemoConfiguration {
+
+}

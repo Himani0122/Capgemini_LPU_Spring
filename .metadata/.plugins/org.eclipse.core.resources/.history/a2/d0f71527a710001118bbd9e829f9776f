@@ -1,0 +1,37 @@
+package classlevelconfig;
+
+import java.util.Scanner;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+
+@Component
+public class Person {
+	
+	//Dependency Injection
+	@Autowired
+	private Mobile mo;
+	
+	@Autowired
+	private Scanner scan;
+	
+	public Scanner getScan() {
+		return scan;
+	}
+
+	public void setScan(Scanner scan) {
+		this.scan = scan;
+	}
+
+	public Mobile getMo() {
+		return mo;
+	}
+
+	public void setMo(Mobile mo) {
+		this.mo = mo;
+	}
+
+	public void message() {
+		System.out.println("Hi");
+	}
+}

@@ -1,0 +1,5 @@
+package com.SpringHibernate.dao;
+
+public class Employeedao {
+
+}

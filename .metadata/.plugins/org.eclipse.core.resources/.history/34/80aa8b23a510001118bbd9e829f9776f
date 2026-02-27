@@ -1,0 +1,21 @@
+package classlevelconfig;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class Person {
+	
+	private Mobile mo;
+	
+	public Mobile getMo() {
+		return mo;
+	}
+
+	public void setMo(Mobile mo) {
+		this.mo = mo;
+	}
+
+	public void message() {
+		System.out.println("Hi");
+	}
+}
